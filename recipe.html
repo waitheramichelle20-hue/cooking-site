@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MICHELLE RECIPE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background: #28a745;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-top: 20px;
+            color: #28a745;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-top: 10px;
+            line-height: 1.8;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            background: #222;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍗 Fried Chicken Recipe</h1>
+</header>
+
+<div class="container">
+
+    <h2>Ingredients</h2>
+    <ul>
+        <li>1 kg chicken pieces</li>
+        <li>2 cups flour</li>
+        <li>1 teaspoon salt</li>
+        <li>1 teaspoon black pepper</li>
+        <li>1 teaspoon paprika</li>
+        <li>2 eggs</li>
+        <li>Cooking oil</li>
+    </ul>
+
+    <h2>Instructions</h2>
+    <ol>
+        <li>Mix flour, salt, pepper and paprika.</li>
+        <li>Beat eggs in a bowl.</li>
+        <li>Dip chicken in eggs, then coat with flour mixture.</li>
+        <li>Heat oil in a pan.</li>
+        <li>Fry chicken until golden brown.</li>
+        <li>Serve hot and enjoy!</li>
+    </ol>
+
+    <button onclick="showMessage()">Click for Cooking Tip</button>
+
+</div>
+
+<footer>
+    <p>© 2026 MICHELLE RECIPE BOOK</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("🔥 Tip: Let the chicken rest 5 minutes before serving for better flavor!");
+    }
+</script>
+
+</body>
+</html>
